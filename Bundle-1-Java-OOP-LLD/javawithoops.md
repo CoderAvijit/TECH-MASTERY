@@ -644,7 +644,7 @@ Java has exactly **8 primitive types**. They are NOT objects — they live on th
 | `long`  | 8 bytes | 0L      | -2⁶³ to 2⁶³-1                             | `Long`        |
 | `float` | 4 bytes | 0.0f    | ~±3.4×10³⁸, 6-7 decimal digits precision   | `Float`       |
 | `double`| 8 bytes | 0.0d    | ~±1.8×10³⁰⁸, 15-16 decimal digits precision| `Double`      |
-| `char`  | 2 bytes | ' '| 0 to 65,535 (Unicode UTF-16 code unit)     | `Character`   |
+| `char`  | 2 bytes | '\u0000'| 0 to 65,535 (Unicode UTF-16 code unit)     | `Character`   |
 | `boolean`| JVM-specific | false | true / false only                   | `Boolean`     |
 
 **Critical note on `boolean`:** The JVM spec does not define a size for `boolean` — it is implementation-dependent. In practice, HotSpot JVM uses 1 byte for a `boolean` field in an object and 4 bytes for a local `boolean` variable (for alignment).
